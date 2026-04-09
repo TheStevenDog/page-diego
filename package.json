@@ -2,7 +2,7 @@
   "name": "page-diego",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://TheStevenDog.github.io/LandingPageApexSolutions/",
+  "homepage": "https://TheStevenDog.github.io/page-diego/",
   "type": "module",
   "scripts": {
     "predeploy": "npm run build",
